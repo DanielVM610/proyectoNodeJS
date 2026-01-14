@@ -1,0 +1,37 @@
+extends ./layout/index
+
+
+block slider
+    .slider
+        h1 Rio de Janeiro
+        em aventura
+
+block contenido
+    main.container.mt-5
+        h2.text-center.mb-5 Sobre Nosotros
+        .row.mb-5 
+            .col-md-6 
+                p Lorem ipsum dolor sit amet,te egestasor ut semper varius. Donec facilisis, libero in feugiat imperdiet, odio metus posuere nunc, tempor pulvinar metus nisl eu neque. Cras purus erat, elementum ut ultricies sit amet, fermentum ut enim. Pellentesque cursus commodo maximus. Vivamus et purus orci. Aliquam dictum sem in dolor suscipit, in efficitur metus consequat. Praesent venenatis vehicula ligula non pharetra.
+                p Aliquam in neque er parturient montes, nascetur ridiculus mus. Morbi magna dui, fermentum vel sapien at, luctus malesuada enim. Duis fringilla bibendum nisi, at interdum felis maximus sed. In hendrerit ante nec lectus auctor, quis ultrices est hendrerit. Aliquam erat volutpat. Duis sit amet nunc malesuada, luctus mi ac, aliquet sem. Donec sed vehicula libero. Phasellus sollicitudin maximus consectetur. Fusce non varius metus, eget rhoncus orci. Mauris eget lectus gravida, ultrices turpis et, dignissim turpis. Cras ligula felis, sollicitudin ac felis nec, convallis dignissim leo.
+            .col-md-6 
+                img(src= "/img/inicio_nosotros.jpg", alt=" imagen nosotros", class="img-fluid")
+        
+
+
+        include ./layout/bloque_viajes
+    
+    .descuento
+        .container
+            .row
+                .col-md-6
+                    .contenido
+                        h3 5% de Descuento
+                        p.titulo Viaje de Canada 
+                        p.fecha 20 de Marzo de 2026 - 25 de Marzo de 2026
+                        p.precio $2,600 USD
+
+    .container
+        h2.mt-5.text-center Testimoniales
+        include ./layout/bloque_testimoniales
+
+
